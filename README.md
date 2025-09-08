@@ -13,7 +13,9 @@ and evaluate them with **MSE (Mean Squared Error)** and **R² (Coefficient of De
 
 ## 📂 Project Structure
 ├── House_Price_Prediction.ipynb # Jupyter notebook with full ML pipeline
+
 ├── README.md # Project documentation
+
 ├── requirements.txt # Dependencies
 
 ## ⚙️ Installation
